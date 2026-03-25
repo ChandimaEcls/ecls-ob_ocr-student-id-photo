@@ -9,6 +9,5 @@ eng.traineddata
 
 package.json
 package-lock.json
-tsconfig.json
 
 output.txt
