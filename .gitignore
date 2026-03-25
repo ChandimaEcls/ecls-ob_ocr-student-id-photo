@@ -1,0 +1,14 @@
+input/
+manual_review/
+node_modules/
+original/
+output/
+temp/
+
+eng.traineddata
+
+package.json
+package-lock.json
+tsconfig.json
+
+output.txt
